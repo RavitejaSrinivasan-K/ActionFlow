@@ -1,0 +1,27 @@
+{
+  "name": "actionflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:features": "cucumber-js --require ./features/step_definitions/**/*.js --publish-quiet"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RavitejaSrinivasan-K/ActionFlow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RavitejaSrinivasan-K/ActionFlow/issues"
+  },
+  "homepage": "https://github.com/RavitejaSrinivasan-K/ActionFlow#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.2",
+    "@cucumber/cucumber": "^9.0.0",
+    "playwright": "^1.57.0"
+  }
+}
